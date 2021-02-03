@@ -7,7 +7,7 @@ This is the example of using PlantUML
 ![](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuU9ooazIqBLJSCp9J4vLi5B8ICt9oUS2yq32G5cGO2ONbqDgNWfG0m00)
 
 <details>
-  <summary>stuff with *mark* **down** in `summary` doesn't work any more, use HTML <i>italics</i> and <b>bold</b> instead in <code>&lt;summary&gt;</code> (<i>click to expand</i>)</summary>
+  <summary><img alt="" src="http://www.plantuml.com/plantuml/png/SoWkIImgAStDuU9ooazIqBLJSCp9J4vLi5B8ICt9oUS2yq32G5cGO2ONbqDgNWfG0m00"/> (<i>click to expand</i>)</summary>
   <!-- have to be followed by an empty line! -->
 
 ## *formatted* **heading** with [a](link)
